@@ -36,6 +36,11 @@ jobs:
           git clone --depth 1 https://github.com/stemedplus/stemedplus-theme.git "$RUNNER_TEMP/stemedplus-theme"
           python "$RUNNER_TEMP/stemedplus-theme/apply.py" .
       - run: python scripts/build.py
+      - name: Write the sitemap for search engines
+        run: |
+          if [ -f "$RUNNER_TEMP/stemedplus-theme/sitemap.py" ]; then
+            python "$RUNNER_TEMP/stemedplus-theme/sitemap.py" site https://stemedplus.github.io/stem-ed-research-programs/
+          fi
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
