@@ -3,6 +3,10 @@ description: Correct a listing, confirm it is still current, or ask for a progra
 title: "Update: <institution>, <discipline>"
 labels: ["update program"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Once a maintainer makes the change, it shows on the board within 24 hours (the board updates once a day).
   - type: input
     id: program
     attributes:
