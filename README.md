@@ -36,9 +36,9 @@ Each program records five things:
 
 ## Programs
 
-The list starts with Earth Science (geoscience) education research programs, carried over from the
-[Geocognition Research Laboratory's list of geocognition and geoscience education research programs](https://geocognitionresearchlab.stemedplus.org/graduate-study/geocognition-geoscience-education-research-programs/),
-maintained by Julie Libarkin.
+The list starts with Earth Science (geoscience) education research programs from Julie Libarkin's
+[list of geocognition and geoscience education research programs](https://geocognitionresearchlab.stemedplus.org/graduate-study/geocognition-geoscience-education-research-programs/)
+(Geocognition Research Laboratory), now maintained here on STEMEd+.
 Chemistry education research programs were added in November 2026, with permission from
 Maia Popova (University of North Carolina at Greensboro), from the
 [map of CER graduate programs](https://www.google.com/maps/d/viewer?mid=1tOLvDVfZSSPT4gs00RcV1-adN2o).
