@@ -1,0 +1,12 @@
+id: purdue-university-bioscience
+institution:
+  name: Purdue University
+  country: United States
+home_department: Department of Biological Sciences
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Nancy Pelaez
+url: https://www.bio.purdue.edu/Academic/graduate/pdf/BioEdAreaGradOpportunities.pdf
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

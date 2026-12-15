@@ -1,0 +1,11 @@
+id: university-of-massachusetts-lowell-bioscience
+institution:
+  name: University of Massachusetts Lowell
+  country: United States
+home_department: "Department of Biological Sciences (MS in Biology: Education, Communication and Outreach Option)"
+degree_types: [MS]
+disciplines: [bioscience]
+faculty:
+  - name: Naomi Wernick
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

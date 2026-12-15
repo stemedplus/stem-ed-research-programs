@@ -1,0 +1,12 @@
+id: idaho-state-university-bioscience
+institution:
+  name: Idaho State University
+  country: United States
+home_department: Department of Biological Sciences
+degree_types: [MS, DA, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Anna Strimaitis Grinath
+url: https://www.isu.edu/biology/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2019-12-25

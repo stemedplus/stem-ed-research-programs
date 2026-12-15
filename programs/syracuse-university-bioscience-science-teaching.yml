@@ -1,0 +1,12 @@
+id: syracuse-university-bioscience-science-teaching
+institution:
+  name: Syracuse University
+  country: United States
+home_department: "Department of Science Teaching, College of Arts and Sciences (PhD in College Science Teaching)"
+degree_types: [PhD]
+disciplines: [bioscience, science_education]
+faculty:
+  - name: Jason Wiles
+url: http://sciteach.syr.edu/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2020-05-29

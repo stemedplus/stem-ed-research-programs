@@ -1,0 +1,12 @@
+id: university-of-new-hampshire-bioscience
+institution:
+  name: University of New Hampshire
+  country: United States
+home_department: Department of Biological Sciences
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Melissa Aikens
+url: https://colsa.unh.edu/biological-sciences
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

@@ -1,0 +1,12 @@
+id: north-dakota-state-university-bioscience
+institution:
+  name: North Dakota State University
+  country: United States
+home_department: "Department of Biological Sciences, with the DBER dual PhD"
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Jenni Momsen
+url: https://www.ndsu.edu/dber/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

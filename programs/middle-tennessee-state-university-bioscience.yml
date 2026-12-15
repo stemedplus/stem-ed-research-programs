@@ -1,0 +1,12 @@
+id: middle-tennessee-state-university-bioscience
+institution:
+  name: Middle Tennessee State University
+  country: United States
+home_department: "Mathematics and Science Education PhD Program, with the Department of Biology"
+degree_types: [PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Grant Gardner
+url: https://www.mtsu.edu/programs/math-science-education-phd/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

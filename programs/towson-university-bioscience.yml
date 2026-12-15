@@ -1,0 +1,12 @@
+id: towson-university-bioscience
+institution:
+  name: Towson University
+  country: United States
+home_department: Department of Biological Sciences
+degree_types: [MS]
+disciplines: [bioscience]
+faculty:
+  - name: Crystal Uminski
+url: https://www.towson.edu/fcsm/departments/biology/gradbiology/thesis.html
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2025-08-01

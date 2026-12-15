@@ -1,0 +1,13 @@
+id: university-of-washington-bioscience
+institution:
+  name: University of Washington
+  country: United States
+home_department: Department of Biology
+degree_types: [PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Stephanie Halmo
+  - name: Elli Theobald
+url: https://www.biology.washington.edu/programs/graduate/phd-program
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2025-08-01

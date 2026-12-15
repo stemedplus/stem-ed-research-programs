@@ -1,0 +1,13 @@
+id: colorado-state-university-bioscience
+institution:
+  name: Colorado State University
+  country: United States
+home_department: "Department of Microbiology, Immunology, and Pathology"
+degree_types: [PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Justine Liepkalns
+  - name: Nicole Kelp
+url: https://graduateschool.colostate.edu/programs/microbiology-phd/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2022-10-17

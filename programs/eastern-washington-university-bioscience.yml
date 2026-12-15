@@ -1,0 +1,12 @@
+id: eastern-washington-university-bioscience
+institution:
+  name: Eastern Washington University
+  country: United States
+home_department: Department of Biology
+degree_types: [MS]
+disciplines: [bioscience]
+faculty:
+  - name: Bo Idsardi
+url: https://www.ewu.edu/cstem/biology/biology-ms/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2019-12-25

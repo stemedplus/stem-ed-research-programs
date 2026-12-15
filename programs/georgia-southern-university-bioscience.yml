@@ -1,0 +1,12 @@
+id: georgia-southern-university-bioscience
+institution:
+  name: Georgia Southern University
+  country: United States
+home_department: Department of Biology
+degree_types: [MS]
+disciplines: [bioscience]
+faculty:
+  - name: Sue Ellen DeChenne-Peters
+url: https://cosm.georgiasouthern.edu/biology/graduate-program-2/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

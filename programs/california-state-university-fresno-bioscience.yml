@@ -1,0 +1,12 @@
+id: california-state-university-fresno-bioscience
+institution:
+  name: "California State University, Fresno"
+  country: United States
+home_department: Department of Biology
+degree_types: [MS]
+disciplines: [bioscience]
+faculty:
+  - name: Emily Walter
+url: https://csm.fresnostate.edu/biology/index.html
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2025-04-03

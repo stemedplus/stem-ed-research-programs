@@ -48,7 +48,7 @@ institution:
   country: United States
   # ror: https://ror.org/0xxxxxxxx   # optional ROR identifier
 home_department: Department of Chemistry   # add partner units after "with"
-degree_types: [MS, PhD]                    # BS, MA, MS, MEd, MAT, MHPE, EdD, PhD, Certificate
+degree_types: [MS, PhD]                    # BS, MA, MS, MEd, MAT, MHPE, EdD, DA, PhD, Certificate
 disciplines: [chemistry]                   # ids from schema/stemedplus_disciplines.json
 faculty:
   - name: Firstname Lastname

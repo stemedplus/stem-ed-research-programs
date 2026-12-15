@@ -1,0 +1,12 @@
+id: cornell-university-bioscience
+institution:
+  name: Cornell University
+  country: United States
+home_department: Department of Ecology and Evolutionary Biology
+degree_types: [PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Michelle Smith
+url: https://ecologyandevolution.cornell.edu/graduate
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

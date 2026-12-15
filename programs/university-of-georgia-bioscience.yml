@@ -1,0 +1,12 @@
+id: university-of-georgia-bioscience
+institution:
+  name: University of Georgia
+  country: United States
+home_department: Integrated Life Sciences
+degree_types: [PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Emma Goodwin
+url: https://ils.uga.edu/faculty/by-interdisciplinary-groups/biology-education-research/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2025-08-01

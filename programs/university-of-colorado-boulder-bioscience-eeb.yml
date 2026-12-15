@@ -1,0 +1,13 @@
+id: university-of-colorado-boulder-bioscience-eeb
+institution:
+  name: University of Colorado Boulder
+  country: United States
+home_department: Department of Ecology and Evolutionary Biology
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Lisa Corwin
+  - name: Andrew Martin
+url: https://www.colorado.edu/lab/corwin-reach/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

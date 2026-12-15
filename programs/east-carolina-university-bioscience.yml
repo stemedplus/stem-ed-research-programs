@@ -1,0 +1,12 @@
+id: east-carolina-university-bioscience
+institution:
+  name: East Carolina University
+  country: United States
+home_department: Department of Biology (PhD in Interdisciplinary Biological Sciences)
+degree_types: [PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Heather Vance-Chalcraft
+url: https://ecu.edu/biology
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2020-05-29

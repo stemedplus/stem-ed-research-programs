@@ -1,0 +1,12 @@
+id: university-of-colorado-boulder-bioscience-mcdb
+institution:
+  name: University of Colorado Boulder
+  country: United States
+home_department: "Department of Molecular, Cellular and Developmental Biology"
+degree_types: [PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Jenny Knight
+url: https://www.colorado.edu/mcdb/graduate-program
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

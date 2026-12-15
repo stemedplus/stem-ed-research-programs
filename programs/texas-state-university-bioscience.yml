@@ -1,0 +1,13 @@
+id: texas-state-university-bioscience
+institution:
+  name: Texas State University
+  country: United States
+home_department: Department of Biology
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Kristy Daniel
+  - name: Carrie Bucklin
+url: https://txstbiologyeducationresearch.wp.txstate.edu/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2023-09-12

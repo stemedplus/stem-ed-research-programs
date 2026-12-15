@@ -1,0 +1,11 @@
+id: florida-international-university-bioscience
+institution:
+  name: Florida International University
+  country: United States
+home_department: Department of Biological Sciences
+degree_types: [PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Bryan Dewbury
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01
