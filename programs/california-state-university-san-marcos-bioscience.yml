@@ -1,0 +1,12 @@
+id: california-state-university-san-marcos-bioscience
+institution:
+  name: California State University San Marcos
+  country: United States
+home_department: Department of Biological Sciences
+degree_types: [MS]
+disciplines: [bioscience]
+faculty:
+  - name: Mallory Rice
+url: https://www.csusm.edu/biology/bioms/index.html
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2022-01-31

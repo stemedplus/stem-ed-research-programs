@@ -1,0 +1,16 @@
+id: university-of-nebraska-lincoln-bioscience
+institution:
+  name: University of Nebraska-Lincoln
+  country: United States
+home_department: "Departments of Biochemistry, Biological Sciences, and Entomology, and School of Natural Resources (specialization in STEM Education Research)"
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Tom Helikar
+  - name: Brian Couch
+  - name: Doug Golick
+  - name: Jenny Dauer
+  - name: Joe Dauer
+url: https://biochem.unl.edu/graduate-program-overview
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2019-12-25

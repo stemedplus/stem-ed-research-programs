@@ -1,0 +1,13 @@
+id: arizona-state-university-bioscience
+institution:
+  name: Arizona State University
+  country: United States
+home_department: School of Life Sciences
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Katelyn Cooper
+  - name: Sara Brownell
+url: https://katelyncooper1.wixsite.com/bioedlab
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

@@ -1,0 +1,12 @@
+id: howard-university-bioscience
+institution:
+  name: Howard University
+  country: United States
+home_department: Department of Biology
+degree_types: [PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Ryan Dunk
+url: https://biology.howard.edu/academics/graduate-studies
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2025-04-01

@@ -1,0 +1,12 @@
+id: university-of-tennessee-knoxville-bioscience
+institution:
+  name: "University of Tennessee, Knoxville"
+  country: United States
+home_department: Department of Ecology and Evolutionary Biology
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Beth Schussler
+url: https://eeb.utk.edu/graduate-students/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

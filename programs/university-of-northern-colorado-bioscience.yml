@@ -1,0 +1,12 @@
+id: university-of-northern-colorado-bioscience
+institution:
+  name: University of Northern Colorado
+  country: United States
+home_department: School of Biological Sciences
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Emily Holt
+url: https://www.unco.edu/nhs/biology/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

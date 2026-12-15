@@ -1,0 +1,14 @@
+id: brigham-young-university-bioscience
+institution:
+  name: Brigham Young University
+  country: United States
+home_department: Department of Biology
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Jamie Jensen
+  - name: Liz Bailey
+  - name: Stephen Piccolo
+url: https://biology.byu.edu/phd-biology
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

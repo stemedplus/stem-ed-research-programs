@@ -1,0 +1,11 @@
+id: university-of-rhode-island-bioscience
+institution:
+  name: University of Rhode Island
+  country: United States
+home_department: Department of Biological Sciences
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Angela Google
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

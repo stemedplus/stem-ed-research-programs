@@ -1,0 +1,13 @@
+id: university-at-buffalo-bioscience
+institution:
+  name: University at Buffalo
+  country: United States
+home_department: "Department of Biological Sciences, or Department of Pharmacology and Toxicology (PhD in Biomedical Sciences)"
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Robin Costello
+  - name: Melissa McCartney
+url: https://arts-sciences.buffalo.edu/biological-sciences/graduate/overview/admissions.html
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

@@ -1,0 +1,12 @@
+id: university-of-colorado-denver-bioscience
+institution:
+  name: University of Colorado Denver
+  country: United States
+home_department: Department of Integrative Biology
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Laurel Hartley
+url: https://clas.ucdenver.edu/integrative-biology/academics/graduate-programs
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2019-11-06

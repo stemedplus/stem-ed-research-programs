@@ -1,0 +1,12 @@
+id: northern-illinois-university-bioscience
+institution:
+  name: Northern Illinois University
+  country: United States
+home_department: Department of Biological Sciences
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Heather Bergan-Roller
+url: https://www.niu.edu/biology/academics/graduate-studies/biology-education.shtml
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

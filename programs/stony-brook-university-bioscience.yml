@@ -1,0 +1,12 @@
+id: stony-brook-university-bioscience
+institution:
+  name: Stony Brook University
+  country: United States
+home_department: Department of Ecology and Evolution
+degree_types: [PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Ross Nehm
+url: https://www.stonybrook.edu/ecoevo/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

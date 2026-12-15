@@ -1,0 +1,12 @@
+id: tufts-university-bioscience
+institution:
+  name: Tufts University
+  country: United States
+home_department: "Department of Education (MS and PhD in STEM Education), or Department of Biology (PhD)"
+degree_types: [MS, PhD]
+disciplines: [bioscience, science_education]
+faculty:
+  - name: Julia Gouvea
+url: https://as.tufts.edu/biology/current-students/graduate-programs/phd-biology
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2021-11-16

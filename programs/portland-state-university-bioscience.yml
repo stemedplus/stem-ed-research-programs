@@ -1,0 +1,12 @@
+id: portland-state-university-bioscience
+institution:
+  name: Portland State University
+  country: United States
+home_department: Department of Biology
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Erin Shortlidge
+url: https://www.shortlidgegroup.org/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2022-11-06

@@ -1,0 +1,12 @@
+id: louisiana-state-university-bioscience
+institution:
+  name: Louisiana State University
+  country: United States
+home_department: Department of Biological Sciences
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Maryrose Weatherton
+url: https://www.lsu.edu/science/biosci/programs/graduate/prospective-students.php
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

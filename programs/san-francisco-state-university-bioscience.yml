@@ -1,0 +1,12 @@
+id: san-francisco-state-university-bioscience
+institution:
+  name: San Francisco State University
+  country: United States
+home_department: Department of Biology
+degree_types: [MS]
+disciplines: [bioscience]
+faculty:
+  - name: Kimberly Tanner
+url: http://www.sfsusepal.org/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

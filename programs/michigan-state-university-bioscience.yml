@@ -1,0 +1,14 @@
+id: michigan-state-university-bioscience
+institution:
+  name: Michigan State University
+  country: United States
+home_department: "Department of Physiology (PhD in Molecular, Cellular and Integrative Physiology)"
+degree_types: [PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Shahnaz Masani
+  - name: Jennifer Doherty
+  - name: Douglas Luckie
+url: https://physiology.natsci.msu.edu/academics/graduate/molecular-cellular-and-integrative-physiology-ph-d-program/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

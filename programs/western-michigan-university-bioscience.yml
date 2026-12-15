@@ -1,0 +1,12 @@
+id: western-michigan-university-bioscience
+institution:
+  name: Western Michigan University
+  country: United States
+home_department: "Mallinson Institute for Science Education (PhD in Science Education: Biology)"
+degree_types: [PhD]
+disciplines: [bioscience, science_education]
+faculty:
+  - name: Emily Driessen
+url: https://wmich.edu/science/doctoral
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2025-05-21

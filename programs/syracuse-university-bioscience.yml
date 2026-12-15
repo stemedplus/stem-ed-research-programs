@@ -1,0 +1,12 @@
+id: syracuse-university-bioscience
+institution:
+  name: Syracuse University
+  country: United States
+home_department: Department of Biology
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Jason Wiles
+url: http://biology.syr.edu/graduate/programs.html
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01

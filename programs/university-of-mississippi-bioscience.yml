@@ -1,0 +1,12 @@
+id: university-of-mississippi-bioscience
+institution:
+  name: University of Mississippi
+  country: United States
+home_department: Department of Biology
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Sharday Ewell
+url: https://biology.olemiss.edu/programs/graduate/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2026-02-11

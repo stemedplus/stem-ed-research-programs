@@ -1,0 +1,12 @@
+id: university-of-alabama-bioscience
+institution:
+  name: The University of Alabama
+  country: United States
+home_department: Department of Biological Sciences
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Kaleb Heinrich
+url: https://bioed.ua.edu/
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2025-04-01

@@ -1,0 +1,12 @@
+id: bowling-green-state-university-bioscience
+institution:
+  name: Bowling Green State University
+  country: United States
+home_department: Department of Biological Sciences
+degree_types: [MS, PhD]
+disciplines: [bioscience]
+faculty:
+  - name: Karen Sirum
+url: https://www.bgsu.edu/arts-and-sciences/biological-sciences.html
+source: https://saberbio.wildapricot.org/Graduate-programs-in-BER
+last_verified: 2024-02-01
