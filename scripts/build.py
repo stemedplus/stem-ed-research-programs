@@ -205,7 +205,7 @@ def new_programs_rss(programs: list[dict], added: dict[str, str]) -> str:
         if day:
             stamp = dt.datetime.strptime(day[:10], "%Y-%m-%d").replace(tzinfo=dt.timezone.utc)
             date = f"<pubDate>{format_datetime(stamp)}</pubDate>"
-        items.append(f"<item><title>{escape(title)}</title><link>{escape(r['url'])}</link>"
+        items.append(f"<item><title>{escape(title)}</title><link>{escape(r.get('url') or SITE_URL)}</link>"
                      f'<guid isPermaLink="false">{escape(SITE_URL + "#" + r["id"])}</guid>{date}'
                      + "".join(f"<category>{escape(DISCIPLINES.get(d, d))}</category>" for d in r.get("disciplines") or [])
                      + f"<description>{escape('. '.join(x for x in parts if x))}</description></item>")
